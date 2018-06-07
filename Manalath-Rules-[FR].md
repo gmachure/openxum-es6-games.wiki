@@ -10,7 +10,7 @@ Manalath (du latin. "manus", fait référence aux cinq doigts de la main) est un
 ### Déroulement d'une partie
 Lors de leurs tour, chaque joueur doit placer une pièce d'une couleur quelconque sur un emplacement libre.
 
-# Contraintes
+### Contraintes
 Une pile de plus de 5 pièces ne peut être constituée.
 
 ### Conditions de victoire
