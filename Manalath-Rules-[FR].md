@@ -1,5 +1,3 @@
-# Règles du jeu Manalath
-
 ## Introduction
 Manalath (du latin. "manus", fait référence aux cinq doigts de la main) est un jeu pour deux joueurs ce dernier provient de la famille de jeux Yavalath-like games. Contrairement à Yavalath celui-ci a été conçu par des humains.
 
