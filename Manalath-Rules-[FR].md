@@ -11,13 +11,13 @@ Manalath (du latin. "manus", fait référence aux cinq doigts de la main) est un
 Lors de leurs tour, chaque joueur doit placer une pièce d'une couleur quelconque sur un emplacement libre.
 
 ### Contraintes
-Une ligne de plus de 5 pièces ne peut être constituée.
+Une groupe de plus de 5 pièces ne peut être constituée.
 
 ### Conditions de victoire
 Les conditions de victoire sont évaluées après chaque tour *uniquement pour le joueur qui vient de jouer* !
 
-* Si un joueur constitue une ligne de 5 pièces de sa couleur, alors il remporte la partie.
-* En revanche, si un joueur constitue une ligne de 4 pièces de sa couleur, alors il perd la partie.
+* Si un joueur constitue un groupe de 5 pièces de sa couleur, alors il remporte la partie.
+* En revanche, si un joueur constitue un groupe de 4 pièces de sa couleur, alors il perd la partie.
 
 Il arrive que dans des rares situations, si un joueur ne peut se déplacer, il est dans l'obligation de passer son tour.
 Dans le cas échéant, les conditions de victoire/défaites sont tout de même évaluées.
